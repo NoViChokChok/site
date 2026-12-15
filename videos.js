@@ -5,7 +5,7 @@ const portfolioVideos = {
   "Motion": ["", "", ""],
   "Horizontal": ["https://youtu.be/yrucJJD4D5o", "", ""],
   "Shorts": ["", "", ""],
-  "Edits": ["https://youtu.be/jIGcKZJPvZs", "https://youtu.be/jfAfZYvcx20", "https://youtu.be/XE2baYhPSf8"],
+  "Edits": ["https://youtu.be/BbneM1_8nNQ?si=1aUeRsmdHJN1LtLC", "https://youtu.be/Ug3NFTfsOqY?si=3x0eLPEKS_N-O235", "https://youtu.be/62_su3fcp_I?si=_F-7yZvfQ8WeuFYu"],
   "Reels AI": ["", "", ""],
   "Motion AI": ["", "", ""],
   "Horizontal AI": ["", "", ""],
